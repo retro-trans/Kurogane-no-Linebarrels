@@ -1,0 +1,17 @@
+# the game, builds, patches
+*.iso
+*.xdelta
+incoming/
+# working files: original data, Japanese script, captures, emulator, movies
+work/*
+!work/glossary/
+!work/ui/
+work/ui/*
+!work/ui/labels.json
+!work/translation/
+work/translation/*
+!work/translation/en/
+work/translation/en/*
+!work/translation/en/json/
+tools/xdelta3.exe
+__pycache__/

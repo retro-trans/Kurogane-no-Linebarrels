@@ -1,0 +1,4963 @@
+[
+{
+"id": "598#0",
+"entry": 598,
+"text": "",
+"x": 0,
+"y": 13,
+"width": 83,
+"height": 14,
+"rect": [
+"0x109128"
+]
+},
+{
+"id": "598#1",
+"entry": 598,
+"text": "Fireproof Armor",
+"x": 83,
+"y": 13,
+"width": 79,
+"height": 14,
+"rect": [
+"0x109228",
+"0x109400"
+]
+},
+{
+"id": "598#2",
+"entry": 598,
+"text": "",
+"x": 162,
+"y": 13,
+"width": 75,
+"height": 14,
+"rect": [
+"0x109280"
+]
+},
+{
+"id": "598#3",
+"entry": 598,
+"text": "Plasma Barrier",
+"x": 237,
+"y": 13,
+"width": 73,
+"height": 14,
+"rect": [
+"0x109200"
+]
+},
+{
+"id": "598#4",
+"entry": 598,
+"text": "Beam Reduced",
+"x": 310,
+"y": 13,
+"width": 73,
+"height": 14,
+"rect": [
+"0x109208"
+]
+},
+{
+"id": "598#5",
+"entry": 598,
+"text": "Laser Reduced",
+"x": 383,
+"y": 13,
+"width": 72,
+"height": 14,
+"rect": [
+"0x109278"
+]
+},
+{
+"id": "598#6",
+"entry": 598,
+"text": "Power Counter",
+"x": 0,
+"y": 27,
+"width": 72,
+"height": 14,
+"rect": [
+"0x1093d8"
+]
+},
+{
+"id": "598#7",
+"entry": 598,
+"text": "Hair's Breadth",
+"x": 72,
+"y": 27,
+"width": 69,
+"height": 14,
+"rect": [
+"0x1091b8"
+]
+},
+{
+"id": "598#8",
+"entry": 598,
+"text": "Hayase Corps",
+"x": 141,
+"y": 27,
+"width": 68,
+"height": 14,
+"rect": [
+"0x1091c8"
+]
+},
+{
+"id": "598#9",
+"entry": 598,
+"text": "Gravity Recoil",
+"x": 209,
+"y": 27,
+"width": 68,
+"height": 14,
+"rect": [
+"0x109390"
+]
+},
+{
+"id": "598#10",
+"entry": 598,
+"text": "Binder Guard",
+"x": 277,
+"y": 27,
+"width": 64,
+"height": 14,
+"rect": [
+"0x1091f8"
+]
+},
+{
+"id": "598#11",
+"entry": 598,
+"text": "Status Cured",
+"x": 341,
+"y": 27,
+"width": 64,
+"height": 14,
+"rect": [
+"0x109320"
+]
+},
+{
+"id": "598#12",
+"entry": 598,
+"text": "Can't Attack",
+"x": 405,
+"y": 27,
+"width": 60,
+"height": 14,
+"rect": [
+"0x1092c8"
+]
+},
+{
+"id": "598#13",
+"entry": 598,
+"text": "Afterimage",
+"x": 455,
+"y": 13,
+"width": 56,
+"height": 14,
+"rect": [
+"0x109210"
+]
+},
+{
+"id": "598#14",
+"entry": 598,
+"text": "Can't Move",
+"x": 0,
+"y": 41,
+"width": 54,
+"height": 14,
+"rect": [
+"0x1092c0"
+]
+},
+{
+"id": "598#15",
+"entry": 598,
+"text": "Factor Eye",
+"x": 54,
+"y": 41,
+"width": 52,
+"height": 14,
+"rect": [
+"0x1091d8"
+]
+},
+{
+"id": "598#16",
+"entry": 598,
+"text": "Defense↑",
+"x": 106,
+"y": 41,
+"width": 48,
+"height": 14,
+"rect": [
+"0x109188"
+]
+},
+{
+"id": "598#17",
+"entry": 598,
+"text": "Mobility↑",
+"x": 465,
+"y": 27,
+"width": 47,
+"height": 14,
+"rect": [
+"0x109240",
+"0x109248",
+"0x109260",
+"0x109268"
+]
+},
+{
+"id": "598#18",
+"entry": 598,
+"text": "Mobility↓",
+"x": 154,
+"y": 41,
+"width": 47,
+"height": 14,
+"rect": [
+"0x109298"
+]
+},
+{
+"id": "598#19",
+"entry": 598,
+"text": "Rampage",
+"x": 201,
+"y": 41,
+"width": 46,
+"height": 14,
+"rect": [
+"0x109130"
+]
+},
+{
+"id": "598#20",
+"entry": 598,
+"text": "EM Camo",
+"x": 247,
+"y": 41,
+"width": 46,
+"height": 14,
+"rect": [
+"0x109150",
+"0x109218",
+"0x109270"
+]
+},
+{
+"id": "598#21",
+"entry": 598,
+"text": "Do or Die",
+"x": 293,
+"y": 41,
+"width": 45,
+"height": 14,
+"rect": [
+"0x1093e0"
+]
+},
+{
+"id": "598#22",
+"entry": 598,
+"text": "No Items",
+"x": 338,
+"y": 41,
+"width": 44,
+"height": 14,
+"rect": [
+"0x1092d8"
+]
+},
+{
+"id": "598#23",
+"entry": 598,
+"text": "Reversal",
+"x": 382,
+"y": 41,
+"width": 43,
+"height": 14,
+"rect": [
+"0x109170"
+]
+},
+{
+"id": "598#24",
+"entry": 598,
+"text": "HP Drain",
+"x": 425,
+"y": 41,
+"width": 43,
+"height": 14,
+"rect": [
+"0x1093b0"
+]
+},
+{
+"id": "598#25",
+"entry": 598,
+"text": "Full Heal",
+"x": 468,
+"y": 41,
+"width": 43,
+"height": 14,
+"rect": [
+"0x1093e8"
+]
+},
+{
+"id": "598#26",
+"entry": 598,
+"text": "Override",
+"x": 0,
+"y": 55,
+"width": 42,
+"height": 14,
+"rect": [
+"0x109220"
+]
+},
+{
+"id": "598#27",
+"entry": 598,
+"text": "EN Drain",
+"x": 42,
+"y": 55,
+"width": 42,
+"height": 14,
+"rect": [
+"0x1093a8"
+]
+},
+{
+"id": "598#28",
+"entry": 598,
+"text": "Stopped",
+"x": 84,
+"y": 55,
+"width": 41,
+"height": 14,
+"rect": [
+"0x1092e0"
+]
+},
+{
+"id": "598#29",
+"entry": 598,
+"text": "NP Heal",
+"x": 125,
+"y": 55,
+"width": 40,
+"height": 14,
+"rect": [
+"0x109158",
+"0x109310",
+"0x109338"
+]
+},
+{
+"id": "598#30",
+"entry": 598,
+"text": "Counter",
+"x": 165,
+"y": 55,
+"width": 40,
+"height": 14,
+"rect": [
+"0x109178"
+]
+},
+{
+"id": "598#31",
+"entry": 598,
+"text": "Imagine",
+"x": 205,
+"y": 55,
+"width": 40,
+"height": 14,
+"rect": [
+"0x1091d0"
+]
+},
+{
+"id": "598#32",
+"entry": 598,
+"text": "Attack↓",
+"x": 245,
+"y": 55,
+"width": 40,
+"height": 14,
+"rect": [
+"0x1092a8"
+]
+},
+{
+"id": "598#33",
+"entry": 598,
+"text": "No HNM",
+"x": 285,
+"y": 55,
+"width": 40,
+"height": 14,
+"rect": [
+"0x1092d0"
+]
+},
+{
+"id": "598#34",
+"entry": 598,
+"text": "HP Heal",
+"x": 325,
+"y": 55,
+"width": 40,
+"height": 14,
+"rect": [
+"0x109300",
+"0x109350",
+"0x109358",
+"0x109360",
+"0x109368",
+"0x109370",
+"0x109378"
+]
+},
+{
+"id": "598#35",
+"entry": 598,
+"text": "EN Leak",
+"x": 365,
+"y": 55,
+"width": 40,
+"height": 14,
+"rect": [
+"0x109398"
+]
+},
+{
+"id": "598#36",
+"entry": 598,
+"text": "EX Turn",
+"x": 405,
+"y": 55,
+"width": 39,
+"height": 14,
+"rect": [
+"0x1091a0"
+]
+},
+{
+"id": "598#37",
+"entry": 598,
+"text": "Armor↑",
+"x": 444,
+"y": 55,
+"width": 39,
+"height": 14,
+"rect": [
+"0x109238",
+"0x109258"
+]
+},
+{
+"id": "598#38",
+"entry": 598,
+"text": "Armor↓",
+"x": 0,
+"y": 69,
+"width": 39,
+"height": 14,
+"rect": [
+"0x1092a0"
+]
+},
+{
+"id": "598#39",
+"entry": 598,
+"text": "Burning",
+"x": 39,
+"y": 69,
+"width": 39,
+"height": 14,
+"rect": [
+"0x1092e8"
+]
+},
+{
+"id": "598#40",
+"entry": 598,
+"text": "EN Heal",
+"x": 78,
+"y": 69,
+"width": 39,
+"height": 14,
+"rect": [
+"0x109308"
+]
+},
+{
+"id": "598#41",
+"entry": 598,
+"text": "Speed↑",
+"x": 117,
+"y": 69,
+"width": 38,
+"height": 14,
+"rect": [
+"0x109198",
+"0x109230",
+"0x109250",
+"0x1092f0",
+"0x1092f8",
+"0x1093c8"
+]
+},
+{
+"id": "598#42",
+"entry": 598,
+"text": "Speed↓",
+"x": 155,
+"y": 69,
+"width": 38,
+"height": 14,
+"rect": [
+"0x1092b0",
+"0x1093d0"
+]
+},
+{
+"id": "598#43",
+"entry": 598,
+"text": "Resist↓",
+"x": 193,
+"y": 69,
+"width": 38,
+"height": 14,
+"rect": [
+"0x1092b8"
+]
+},
+{
+"id": "598#44",
+"entry": 598,
+"text": "Focus↑",
+"x": 231,
+"y": 69,
+"width": 37,
+"height": 14,
+"rect": [
+"0x109190",
+"0x1091a8"
+]
+},
+{
+"id": "598#45",
+"entry": 598,
+"text": "Focus↓",
+"x": 268,
+"y": 69,
+"width": 37,
+"height": 14,
+"rect": [
+"0x109288",
+"0x109290"
+]
+},
+{
+"id": "598#46",
+"entry": 598,
+"text": "Critical",
+"x": 305,
+"y": 69,
+"width": 36,
+"height": 14,
+"rect": [
+"0x109118"
+]
+},
+{
+"id": "598#47",
+"entry": 598,
+"text": "Combo",
+"x": 341,
+"y": 69,
+"width": 35,
+"height": 14,
+"rect": [
+"0x109180"
+]
+},
+{
+"id": "598#48",
+"entry": 598,
+"text": "D-SOIL",
+"x": 376,
+"y": 69,
+"width": 35,
+"height": 14,
+"rect": [
+"0x1091e0",
+"0x1091e8",
+"0x1091f0"
+]
+},
+{
+"id": "598#49",
+"entry": 598,
+"text": "Stalled",
+"x": 411,
+"y": 69,
+"width": 35,
+"height": 14,
+"rect": [
+"0x109388"
+]
+},
+{
+"id": "598#50",
+"entry": 598,
+"text": "Vigor↑",
+"x": 446,
+"y": 69,
+"width": 34,
+"height": 14,
+"rect": [
+"0x109148",
+"0x109160",
+"0x109168",
+"0x109318",
+"0x109328",
+"0x109340",
+"0x109348"
+]
+},
+{
+"id": "598#51",
+"entry": 598,
+"text": "Vigor↓",
+"x": 0,
+"y": 83,
+"width": 34,
+"height": 14,
+"rect": [
+"0x109380"
+]
+},
+{
+"id": "598#52",
+"entry": 598,
+"text": "Supply",
+"x": 34,
+"y": 83,
+"width": 34,
+"height": 14,
+"rect": [
+"0x1093c0"
+]
+},
+{
+"id": "598#53",
+"entry": 598,
+"text": "",
+"x": 68,
+"y": 83,
+"width": 33,
+"height": 14,
+"rect": [
+"0x109330"
+]
+},
+{
+"id": "598#54",
+"entry": 598,
+"text": "Funds",
+"x": 480,
+"y": 69,
+"width": 30,
+"height": 14,
+"rect": [
+"0x109140"
+]
+},
+{
+"id": "598#55",
+"entry": 598,
+"text": "Wrath",
+"x": 101,
+"y": 83,
+"width": 30,
+"height": 14,
+"rect": [
+"0x1091b0"
+]
+},
+{
+"id": "598#56",
+"entry": 598,
+"text": "Miss",
+"x": 483,
+"y": 55,
+"width": 24,
+"height": 14,
+"rect": [
+"0x109120"
+]
+},
+{
+"id": "598#57",
+"entry": 598,
+"text": "Guts",
+"x": 131,
+"y": 83,
+"width": 24,
+"height": 14,
+"rect": [
+"0x1091c0"
+]
+},
+{
+"id": "598#58",
+"entry": 598,
+"text": "Fear",
+"x": 155,
+"y": 83,
+"width": 22,
+"height": 14,
+"rect": [
+"0x1093a0"
+]
+},
+{
+"id": "598#59",
+"entry": 598,
+"text": "Hit",
+"x": 177,
+"y": 83,
+"width": 15,
+"height": 14,
+"rect": [
+"0x109110"
+]
+},
+{
+"id": "598#60",
+"entry": 598,
+"text": "KO",
+"x": 192,
+"y": 83,
+"width": 15,
+"height": 14,
+"rect": [
+"0x1093b8"
+]
+},
+{
+"id": "607#0",
+"entry": 607,
+"text": "Fireproof Armor",
+"x": 0,
+"y": 123,
+"width": 94,
+"height": 18,
+"rect": [
+"0x1013f0"
+]
+},
+{
+"id": "607#1",
+"entry": 607,
+"text": "Plasma Barrier",
+"x": 94,
+"y": 123,
+"width": 86,
+"height": 18,
+"rect": [
+"0x1013e0"
+]
+},
+{
+"id": "607#2",
+"entry": 607,
+"text": "Beam Reduced",
+"x": 180,
+"y": 123,
+"width": 86,
+"height": 18,
+"rect": [
+"0x1013e8"
+]
+},
+{
+"id": "607#3",
+"entry": 607,
+"text": "Laser Reduced",
+"x": 266,
+"y": 123,
+"width": 86,
+"height": 18,
+"rect": [
+"0x1013f8"
+]
+},
+{
+"id": "607#4",
+"entry": 607,
+"text": "Hair's Breadth",
+"x": 352,
+"y": 123,
+"width": 82,
+"height": 18,
+"rect": [
+"0x101418"
+]
+},
+{
+"id": "607#5",
+"entry": 607,
+"text": "Gravity Recoil",
+"x": 0,
+"y": 141,
+"width": 81,
+"height": 18,
+"rect": [
+"0x101490"
+]
+},
+{
+"id": "607#6",
+"entry": 607,
+"text": "Binder Guard",
+"x": 434,
+"y": 123,
+"width": 76,
+"height": 18,
+"rect": [
+"0x1013d8"
+]
+},
+{
+"id": "607#7",
+"entry": 607,
+"text": "Can't Attack",
+"x": 81,
+"y": 141,
+"width": 71,
+"height": 18,
+"rect": [
+"0x101460"
+]
+},
+{
+"id": "607#8",
+"entry": 607,
+"text": "Afterimage",
+"x": 152,
+"y": 141,
+"width": 66,
+"height": 18,
+"rect": [
+"0x101400"
+]
+},
+{
+"id": "607#9",
+"entry": 607,
+"text": "Can't Move",
+"x": 218,
+"y": 141,
+"width": 65,
+"height": 18,
+"rect": [
+"0x101458"
+]
+},
+{
+"id": "607#10",
+"entry": 607,
+"text": "Mobility↓",
+"x": 283,
+"y": 141,
+"width": 56,
+"height": 18,
+"rect": [
+"0x101430"
+]
+},
+{
+"id": "607#11",
+"entry": 607,
+"text": "EM Camo",
+"x": 339,
+"y": 141,
+"width": 55,
+"height": 18,
+"rect": [
+"0x101408"
+]
+},
+{
+"id": "607#12",
+"entry": 607,
+"text": "Do or Die",
+"x": 394,
+"y": 141,
+"width": 54,
+"height": 18,
+"rect": [
+"0x101420"
+]
+},
+{
+"id": "607#13",
+"entry": 607,
+"text": "No Items",
+"x": 448,
+"y": 141,
+"width": 53,
+"height": 18,
+"rect": [
+"0x101470"
+]
+},
+{
+"id": "607#14",
+"entry": 607,
+"text": "Override",
+"x": 0,
+"y": 159,
+"width": 52,
+"height": 18,
+"rect": [
+"0x101410"
+]
+},
+{
+"id": "607#15",
+"entry": 607,
+"text": "HP Drain",
+"x": 52,
+"y": 159,
+"width": 52,
+"height": 18,
+"rect": [
+"0x1014b0"
+]
+},
+{
+"id": "607#16",
+"entry": 607,
+"text": "EN Drain",
+"x": 104,
+"y": 159,
+"width": 51,
+"height": 18,
+"rect": [
+"0x1014a8"
+]
+},
+{
+"id": "607#17",
+"entry": 607,
+"text": "No HNM",
+"x": 155,
+"y": 159,
+"width": 49,
+"height": 18,
+"rect": [
+"0x101468"
+]
+},
+{
+"id": "607#18",
+"entry": 607,
+"text": "Stopped",
+"x": 204,
+"y": 159,
+"width": 49,
+"height": 18,
+"rect": [
+"0x101478"
+]
+},
+{
+"id": "607#19",
+"entry": 607,
+"text": "Attack↓",
+"x": 253,
+"y": 159,
+"width": 48,
+"height": 18,
+"rect": [
+"0x101440"
+]
+},
+{
+"id": "607#20",
+"entry": 607,
+"text": "EN Leak",
+"x": 301,
+"y": 159,
+"width": 48,
+"height": 18,
+"rect": [
+"0x101498"
+]
+},
+{
+"id": "607#21",
+"entry": 607,
+"text": "Burning",
+"x": 349,
+"y": 159,
+"width": 47,
+"height": 18,
+"rect": [
+"0x101480"
+]
+},
+{
+"id": "607#22",
+"entry": 607,
+"text": "Armor↓",
+"x": 396,
+"y": 159,
+"width": 46,
+"height": 18,
+"rect": [
+"0x101438"
+]
+},
+{
+"id": "607#23",
+"entry": 607,
+"text": "Speed↓",
+"x": 442,
+"y": 159,
+"width": 46,
+"height": 18,
+"rect": [
+"0x101448"
+]
+},
+{
+"id": "607#24",
+"entry": 607,
+"text": "Resist↓",
+"x": 0,
+"y": 177,
+"width": 45,
+"height": 18,
+"rect": [
+"0x101450"
+]
+},
+{
+"id": "607#25",
+"entry": 607,
+"text": "Focus↓",
+"x": 45,
+"y": 177,
+"width": 44,
+"height": 18,
+"rect": [
+"0x101428"
+]
+},
+{
+"id": "607#26",
+"entry": 607,
+"text": "Stalled",
+"x": 89,
+"y": 177,
+"width": 42,
+"height": 18,
+"rect": [
+"0x101488"
+]
+},
+{
+"id": "607#27",
+"entry": 607,
+"text": "Supply",
+"x": 131,
+"y": 177,
+"width": 42,
+"height": 18,
+"rect": [
+"0x1014c0"
+]
+},
+{
+"id": "607#28",
+"entry": 607,
+"text": "Fear",
+"x": 173,
+"y": 177,
+"width": 28,
+"height": 18,
+"rect": [
+"0x1014a0"
+]
+},
+{
+"id": "607#29",
+"entry": 607,
+"text": "KO",
+"x": 488,
+"y": 159,
+"width": 19,
+"height": 18,
+"rect": [
+"0x1014b8"
+]
+},
+{
+"id": "607#30",
+"entry": 607,
+"text": "CRITICAL",
+"x": 0,
+"y": 68,
+"width": 114,
+"height": 37,
+"rect": [
+"0x1013b0"
+]
+},
+{
+"id": "607#31",
+"entry": 607,
+"text": "POWER COUNTER",
+"x": 114,
+"y": 68,
+"width": 191,
+"height": 37,
+"rect": [
+"0x1013b8"
+]
+},
+{
+"id": "607#32",
+"entry": 607,
+"text": "MISS",
+"x": 305,
+"y": 68,
+"width": 64,
+"height": 37,
+"rect": [
+"0x1013c8"
+]
+},
+{
+"id": "49#0",
+"entry": 49,
+"text": "Options",
+"x": 0,
+"y": 169,
+"width": 51,
+"height": 19,
+"rect": [
+"0x100e10"
+]
+},
+{
+"id": "49#1",
+"entry": 49,
+"text": "Gallery",
+"x": 52,
+"y": 169,
+"width": 46,
+"height": 19,
+"rect": [
+"0x100df8"
+]
+},
+{
+"id": "49#2",
+"entry": 49,
+"text": "Buy Items",
+"x": 99,
+"y": 169,
+"width": 64,
+"height": 19,
+"rect": [
+"0x100e00"
+]
+},
+{
+"id": "49#3",
+"entry": 49,
+"text": "Sell Items",
+"x": 164,
+"y": 169,
+"width": 65,
+"height": 19,
+"rect": [
+"0x100e08"
+]
+},
+{
+"id": "49#4",
+"entry": 49,
+"text": "Data Install",
+"x": 0,
+"y": 281,
+"width": 73,
+"height": 19,
+"rect": [
+"0x100df0"
+]
+},
+{
+"id": "49#5",
+"entry": 49,
+"text": "Tutorial",
+"x": 74,
+"y": 281,
+"width": 51,
+"height": 19,
+"rect": [
+"0x100e18"
+]
+},
+{
+"id": "49#6",
+"entry": 49,
+"text": "Help",
+"x": 82,
+"y": 267,
+"width": 23,
+"height": 14,
+"rect": [
+"0x100eb0"
+]
+},
+{
+"id": "49#7",
+"entry": 49,
+"text": "",
+"x": 0,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#8",
+"entry": 49,
+"text": "",
+"x": 42,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#9",
+"entry": 49,
+"text": "",
+"x": 84,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#10",
+"entry": 49,
+"text": "",
+"x": 126,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#11",
+"entry": 49,
+"text": "",
+"x": 168,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#12",
+"entry": 49,
+"text": "",
+"x": 210,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#13",
+"entry": 49,
+"text": "",
+"x": 252,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#14",
+"entry": 49,
+"text": "",
+"x": 294,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#15",
+"entry": 49,
+"text": "",
+"x": 378,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#16",
+"entry": 49,
+"text": "",
+"x": 420,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#17",
+"entry": 49,
+"text": "",
+"x": 462,
+"y": 211,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#18",
+"entry": 49,
+"text": "",
+"x": 0,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#19",
+"entry": 49,
+"text": "",
+"x": 84,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#20",
+"entry": 49,
+"text": "",
+"x": 168,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#21",
+"entry": 49,
+"text": "",
+"x": 210,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#22",
+"entry": 49,
+"text": "",
+"x": 252,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#23",
+"entry": 49,
+"text": "",
+"x": 294,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#24",
+"entry": 49,
+"text": "",
+"x": 336,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#25",
+"entry": 49,
+"text": "",
+"x": 378,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#26",
+"entry": 49,
+"text": "",
+"x": 420,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#27",
+"entry": 49,
+"text": "",
+"x": 462,
+"y": 225,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#28",
+"entry": 49,
+"text": "",
+"x": 0,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#29",
+"entry": 49,
+"text": "",
+"x": 42,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#30",
+"entry": 49,
+"text": "",
+"x": 84,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#31",
+"entry": 49,
+"text": "",
+"x": 126,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#32",
+"entry": 49,
+"text": "",
+"x": 168,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#33",
+"entry": 49,
+"text": "",
+"x": 210,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#34",
+"entry": 49,
+"text": "",
+"x": 252,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#35",
+"entry": 49,
+"text": "",
+"x": 294,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#36",
+"entry": 49,
+"text": "",
+"x": 336,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#37",
+"entry": 49,
+"text": "",
+"x": 378,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#38",
+"entry": 49,
+"text": "",
+"x": 420,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#39",
+"entry": 49,
+"text": "",
+"x": 462,
+"y": 239,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#40",
+"entry": 49,
+"text": "",
+"x": 0,
+"y": 253,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#41",
+"entry": 49,
+"text": "",
+"x": 42,
+"y": 253,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#42",
+"entry": 49,
+"text": "",
+"x": 84,
+"y": 253,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#43",
+"entry": 49,
+"text": "",
+"x": 126,
+"y": 253,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#44",
+"entry": 49,
+"text": "",
+"x": 168,
+"y": 253,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#45",
+"entry": 49,
+"text": "",
+"x": 210,
+"y": 253,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#46",
+"entry": 49,
+"text": "",
+"x": 252,
+"y": 253,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#47",
+"entry": 49,
+"text": "",
+"x": 294,
+"y": 253,
+"width": 42,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#48",
+"entry": 49,
+"text": "",
+"x": 494,
+"y": 123,
+"width": 14,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#49",
+"entry": 49,
+"text": "",
+"x": 494,
+"y": 137,
+"width": 14,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#50",
+"entry": 49,
+"text": "",
+"x": 494,
+"y": 151,
+"width": 14,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#51",
+"entry": 49,
+"text": "",
+"x": 494,
+"y": 165,
+"width": 14,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#52",
+"entry": 49,
+"text": "",
+"x": 494,
+"y": 179,
+"width": 14,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#53",
+"entry": 49,
+"text": "",
+"x": 494,
+"y": 193,
+"width": 14,
+"height": 14,
+"rect": []
+},
+{
+"id": "49#54",
+"entry": 49,
+"text": "",
+"x": 480,
+"y": 170,
+"width": 14,
+"height": 14,
+"rect": []
+},
+{
+"id": "595#0",
+"entry": 595,
+"text": "",
+"x": 0,
+"y": 110,
+"width": 208,
+"height": 52,
+"rect": []
+},
+{
+"id": "595#1",
+"entry": 595,
+"text": "",
+"x": 208,
+"y": 110,
+"width": 208,
+"height": 52,
+"rect": []
+},
+{
+"id": "595#2",
+"entry": 595,
+"text": "",
+"x": 416,
+"y": 110,
+"width": 52,
+"height": 52,
+"rect": []
+},
+{
+"id": "595#3",
+"entry": 595,
+"text": "",
+"x": 364,
+"y": 162,
+"width": 104,
+"height": 52,
+"rect": []
+},
+{
+"id": "595#4",
+"entry": 595,
+"text": "",
+"x": 0,
+"y": 162,
+"width": 364,
+"height": 52,
+"rect": []
+},
+{
+"id": "595#5",
+"entry": 595,
+"text": "Anim",
+"x": 480,
+"y": 33,
+"width": 22,
+"height": 9,
+"rect": [
+"0x109568"
+]
+},
+{
+"id": "595#6",
+"entry": 595,
+"text": "On",
+"x": 480,
+"y": 42,
+"width": 12,
+"height": 9,
+"rect": [
+"0x109578"
+]
+},
+{
+"id": "595#7",
+"entry": 595,
+"text": "Off",
+"x": 492,
+"y": 42,
+"width": 17,
+"height": 9,
+"rect": [
+"0x109570"
+]
+},
+{
+"id": "596#0",
+"entry": 596,
+"text": "Mirror Satellite",
+"x": 0,
+"y": 0,
+"width": 78,
+"height": 10,
+"rect": [
+"0x108a90",
+"0x108c08"
+]
+},
+{
+"id": "596#1",
+"entry": 596,
+"text": "Kiriyama Pilot",
+"x": 78,
+"y": 0,
+"width": 70,
+"height": 10,
+"rect": [
+"0x108c28"
+]
+},
+{
+"id": "596#2",
+"entry": 596,
+"text": "Stray Machina",
+"x": 148,
+"y": 0,
+"width": 69,
+"height": 10,
+"rect": [
+"0x108b08"
+]
+},
+{
+"id": "596#3",
+"entry": 596,
+"text": "HFX-19 Jinrai",
+"x": 217,
+"y": 0,
+"width": 67,
+"height": 10,
+"rect": [
+"0x1089e8",
+"0x108ab8"
+]
+},
+{
+"id": "596#4",
+"entry": 596,
+"text": "Shizuna/Izuna",
+"x": 284,
+"y": 0,
+"width": 65,
+"height": 10,
+"rect": [
+"0x108b90"
+]
+},
+{
+"id": "596#5",
+"entry": 596,
+"text": "Katou Soldier",
+"x": 349,
+"y": 0,
+"width": 65,
+"height": 10,
+"rect": [
+"0x108ba0",
+"0x108ba8",
+"0x108bb0",
+"0x108bb8",
+"0x108bc0",
+"0x108bc8"
+]
+},
+{
+"id": "596#6",
+"entry": 596,
+"text": "M-P Machina",
+"x": 414,
+"y": 0,
+"width": 63,
+"height": 10,
+"rect": [
+"0x108ac0",
+"0x108c38"
+]
+},
+{
+"id": "596#7",
+"entry": 596,
+"text": "Takeminakata",
+"x": 0,
+"y": 10,
+"width": 62,
+"height": 10,
+"rect": [
+"0x1089f8",
+"0x108a80"
+]
+},
+{
+"id": "596#8",
+"entry": 596,
+"text": "Tsubaki-hime",
+"x": 62,
+"y": 10,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108a08",
+"0x108a48",
+"0x108a60"
+]
+},
+{
+"id": "596#9",
+"entry": 596,
+"text": "Glein-Neidr",
+"x": 124,
+"y": 10,
+"width": 55,
+"height": 10,
+"rect": [
+"0x108a70"
+]
+},
+{
+"id": "596#10",
+"entry": 596,
+"text": "Kagutsuchi",
+"x": 179,
+"y": 10,
+"width": 51,
+"height": 10,
+"rect": [
+"0x108a10",
+"0x108a50",
+"0x108a68"
+]
+},
+{
+"id": "596#11",
+"entry": 596,
+"text": "Emi Kizaki",
+"x": 230,
+"y": 10,
+"width": 51,
+"height": 10,
+"rect": [
+"0x108b98"
+]
+},
+{
+"id": "596#12",
+"entry": 596,
+"text": "Apparition",
+"x": 281,
+"y": 10,
+"width": 49,
+"height": 10,
+"rect": [
+"0x1089e0",
+"0x108b10"
+]
+},
+{
+"id": "596#13",
+"entry": 596,
+"text": "Linebarrel",
+"x": 330,
+"y": 10,
+"width": 47,
+"height": 10,
+"rect": [
+"0x1089c0",
+"0x108a20"
+]
+},
+{
+"id": "596#14",
+"entry": 596,
+"text": "Hind-Kind",
+"x": 377,
+"y": 10,
+"width": 47,
+"height": 10,
+"rect": [
+"0x1089d0",
+"0x108af8"
+]
+},
+{
+"id": "596#15",
+"entry": 596,
+"text": "Painkiller",
+"x": 424,
+"y": 10,
+"width": 47,
+"height": 10,
+"rect": [
+"0x1089d8",
+"0x108b00"
+]
+},
+{
+"id": "596#16",
+"entry": 596,
+"text": "Yaoyorozu",
+"x": 0,
+"y": 20,
+"width": 47,
+"height": 10,
+"rect": [
+"0x108a88"
+]
+},
+{
+"id": "596#17",
+"entry": 596,
+"text": "Moritsugu",
+"x": 47,
+"y": 20,
+"width": 47,
+"height": 10,
+"rect": [
+"0x108b40",
+"0x108c68",
+"0x108c90"
+]
+},
+{
+"id": "596#18",
+"entry": 596,
+"text": "Yamashita",
+"x": 94,
+"y": 20,
+"width": 47,
+"height": 10,
+"rect": [
+"0x108b48",
+"0x108c70"
+]
+},
+{
+"id": "596#19",
+"entry": 596,
+"text": "Pretender",
+"x": 141,
+"y": 20,
+"width": 45,
+"height": 10,
+"rect": [
+"0x108aa8",
+"0x108b28"
+]
+},
+{
+"id": "596#20",
+"entry": 596,
+"text": "UNKNOWN",
+"x": 186,
+"y": 20,
+"width": 45,
+"height": 10,
+"rect": [
+"0x108ad8",
+"0x108c50"
+]
+},
+{
+"id": "596#21",
+"entry": 596,
+"text": "Satellite",
+"x": 231,
+"y": 20,
+"width": 44,
+"height": 10,
+"rect": [
+"0x108a98",
+"0x108c10"
+]
+},
+{
+"id": "596#22",
+"entry": 596,
+"text": "Miu Kujo",
+"x": 275,
+"y": 20,
+"width": 43,
+"height": 10,
+"rect": [
+"0x108b50",
+"0x108c78"
+]
+},
+{
+"id": "596#23",
+"entry": 596,
+"text": "Domyouji",
+"x": 318,
+"y": 20,
+"width": 42,
+"height": 10,
+"rect": [
+"0x108b60",
+"0x108c30"
+]
+},
+{
+"id": "596#24",
+"entry": 596,
+"text": "Talisman",
+"x": 471,
+"y": 10,
+"width": 41,
+"height": 10,
+"rect": [
+"0x1089f0",
+"0x108a78",
+"0x108b20"
+]
+},
+{
+"id": "596#25",
+"entry": 596,
+"text": "Nakajima",
+"x": 360,
+"y": 20,
+"width": 41,
+"height": 10,
+"rect": [
+"0x108b68",
+"0x108bf0",
+"0x108c98"
+]
+},
+{
+"id": "596#26",
+"entry": 596,
+"text": "Sawatari",
+"x": 401,
+"y": 20,
+"width": 41,
+"height": 10,
+"rect": [
+"0x108b78",
+"0x108bd0"
+]
+},
+{
+"id": "596#27",
+"entry": 596,
+"text": "Kiriyama",
+"x": 442,
+"y": 20,
+"width": 41,
+"height": 10,
+"rect": [
+"0x108c20",
+"0x108ca0"
+]
+},
+{
+"id": "596#28",
+"entry": 596,
+"text": "Yurianne",
+"x": 0,
+"y": 30,
+"width": 40,
+"height": 10,
+"rect": [
+"0x108b80",
+"0x108bd8"
+]
+},
+{
+"id": "596#29",
+"entry": 596,
+"text": "Adamant",
+"x": 40,
+"y": 30,
+"width": 38,
+"height": 10,
+"rect": [
+"0x108ac8",
+"0x108c40"
+]
+},
+{
+"id": "596#30",
+"entry": 596,
+"text": "Deceive",
+"x": 78,
+"y": 30,
+"width": 37,
+"height": 10,
+"rect": [
+"0x108a18"
+]
+},
+{
+"id": "596#31",
+"entry": 596,
+"text": "Demitry",
+"x": 115,
+"y": 30,
+"width": 37,
+"height": 10,
+"rect": [
+"0x108b88",
+"0x108be0"
+]
+},
+{
+"id": "596#32",
+"entry": 596,
+"text": "Vardant",
+"x": 152,
+"y": 30,
+"width": 36,
+"height": 10,
+"rect": [
+"0x1089c8",
+"0x108af0",
+"0x108b18"
+]
+},
+{
+"id": "596#33",
+"entry": 596,
+"text": "Central",
+"x": 477,
+"y": 0,
+"width": 35,
+"height": 10,
+"rect": [
+"0x108ad0",
+"0x108ae8",
+"0x108c48"
+]
+},
+{
+"id": "596#34",
+"entry": 596,
+"text": "Hayase",
+"x": 188,
+"y": 30,
+"width": 33,
+"height": 10,
+"rect": [
+"0x108b38"
+]
+},
+{
+"id": "596#35",
+"entry": 596,
+"text": "Masaki",
+"x": 221,
+"y": 30,
+"width": 33,
+"height": 10,
+"rect": [
+"0x108be8",
+"0x108c58",
+"0x108c60"
+]
+},
+{
+"id": "596#36",
+"entry": 596,
+"text": "Yajima",
+"x": 254,
+"y": 30,
+"width": 31,
+"height": 10,
+"rect": [
+"0x108b58",
+"0x108c88"
+]
+},
+{
+"id": "596#37",
+"entry": 596,
+"text": "Idaten",
+"x": 285,
+"y": 30,
+"width": 30,
+"height": 10,
+"rect": [
+"0x108a00",
+"0x108a40",
+"0x108a58"
+]
+},
+{
+"id": "596#38",
+"entry": 596,
+"text": "Helios",
+"x": 315,
+"y": 30,
+"width": 30,
+"height": 10,
+"rect": [
+"0x108aa0",
+"0x108c18"
+]
+},
+{
+"id": "596#39",
+"entry": 596,
+"text": "Jinrai",
+"x": 483,
+"y": 20,
+"width": 28,
+"height": 10,
+"rect": [
+"0x108ab0",
+"0x108b30",
+"0x108ca8"
+]
+},
+{
+"id": "596#40",
+"entry": 596,
+"text": "Armas",
+"x": 345,
+"y": 30,
+"width": 27,
+"height": 10,
+"rect": [
+"0x108a28",
+"0x108a30",
+"0x108a38"
+]
+},
+{
+"id": "596#41",
+"entry": 596,
+"text": "Naked",
+"x": 372,
+"y": 30,
+"width": 27,
+"height": 10,
+"rect": [
+"0x108ae0"
+]
+},
+{
+"id": "596#42",
+"entry": 596,
+"text": "Ousei",
+"x": 399,
+"y": 30,
+"width": 26,
+"height": 10,
+"rect": [
+"0x108c00"
+]
+},
+{
+"id": "596#43",
+"entry": 596,
+"text": "Jack",
+"x": 425,
+"y": 30,
+"width": 21,
+"height": 10,
+"rect": [
+"0x108b70",
+"0x108bf8"
+]
+},
+{
+"id": "596#44",
+"entry": 596,
+"text": "???",
+"x": 446,
+"y": 30,
+"width": 19,
+"height": 10,
+"rect": [
+"0x108c80"
+]
+},
+{
+"id": "596#45",
+"entry": 596,
+"text": "Own",
+"x": 293,
+"y": 40,
+"width": 18,
+"height": 12,
+"rect": []
+},
+{
+"id": "596#46",
+"entry": 596,
+"text": "Cost",
+"x": 314,
+"y": 40,
+"width": 20,
+"height": 12,
+"rect": []
+},
+{
+"id": "597#0",
+"entry": 597,
+"text": "UNMANNED ARMAS",
+"x": 0,
+"y": 0,
+"width": 88,
+"height": 10,
+"rect": [
+"0x108db8",
+"0x108f30"
+]
+},
+{
+"id": "597#1",
+"entry": 597,
+"text": "Yurianne Faithful",
+"x": 88,
+"y": 0,
+"width": 84,
+"height": 10,
+"rect": [
+"0x108ea8",
+"0x108f00"
+]
+},
+{
+"id": "597#2",
+"entry": 597,
+"text": "Takurou Sawatari",
+"x": 172,
+"y": 0,
+"width": 81,
+"height": 10,
+"rect": [
+"0x108ef8"
+]
+},
+{
+"id": "597#3",
+"entry": 597,
+"text": "Makoto Domyouji",
+"x": 253,
+"y": 0,
+"width": 80,
+"height": 10,
+"rect": [
+"0x108e88",
+"0x108f58"
+]
+},
+{
+"id": "597#4",
+"entry": 597,
+"text": "STRAY MACHINA",
+"x": 333,
+"y": 0,
+"width": 78,
+"height": 10,
+"rect": [
+"0x108e30",
+"0x108fa8"
+]
+},
+{
+"id": "597#5",
+"entry": 597,
+"text": "",
+"x": 411,
+"y": 0,
+"width": 74,
+"height": 10,
+"rect": [
+"0x108e70"
+]
+},
+{
+"id": "597#6",
+"entry": 597,
+"text": "",
+"x": 0,
+"y": 10,
+"width": 74,
+"height": 10,
+"rect": [
+"0x108ea0"
+]
+},
+{
+"id": "597#7",
+"entry": 597,
+"text": "",
+"x": 74,
+"y": 10,
+"width": 74,
+"height": 10,
+"rect": [
+"0x108f98"
+]
+},
+{
+"id": "597#8",
+"entry": 597,
+"text": "",
+"x": 148,
+"y": 10,
+"width": 72,
+"height": 10,
+"rect": [
+"0x108eb0"
+]
+},
+{
+"id": "597#9",
+"entry": 597,
+"text": "",
+"x": 220,
+"y": 10,
+"width": 72,
+"height": 10,
+"rect": [
+"0x108f08"
+]
+},
+{
+"id": "597#10",
+"entry": 597,
+"text": "",
+"x": 292,
+"y": 10,
+"width": 71,
+"height": 10,
+"rect": [
+"0x108f10"
+]
+},
+{
+"id": "597#11",
+"entry": 597,
+"text": "",
+"x": 363,
+"y": 10,
+"width": 71,
+"height": 10,
+"rect": [
+"0x108f78"
+]
+},
+{
+"id": "597#12",
+"entry": 597,
+"text": "",
+"x": 434,
+"y": 10,
+"width": 71,
+"height": 10,
+"rect": [
+"0x108f80"
+]
+},
+{
+"id": "597#13",
+"entry": 597,
+"text": "",
+"x": 0,
+"y": 20,
+"width": 71,
+"height": 10,
+"rect": [
+"0x108f88"
+]
+},
+{
+"id": "597#14",
+"entry": 597,
+"text": "",
+"x": 71,
+"y": 20,
+"width": 68,
+"height": 10,
+"rect": [
+"0x108dc0"
+]
+},
+{
+"id": "597#15",
+"entry": 597,
+"text": "",
+"x": 139,
+"y": 20,
+"width": 68,
+"height": 10,
+"rect": [
+"0x108f38"
+]
+},
+{
+"id": "597#16",
+"entry": 597,
+"text": "ARMAS PILOT",
+"x": 207,
+"y": 20,
+"width": 65,
+"height": 10,
+"rect": [
+"0x108ec8",
+"0x108ed0",
+"0x108ed8"
+]
+},
+{
+"id": "597#17",
+"entry": 597,
+"text": "",
+"x": 272,
+"y": 20,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108e60"
+]
+},
+{
+"id": "597#18",
+"entry": 597,
+"text": "",
+"x": 334,
+"y": 20,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108e68"
+]
+},
+{
+"id": "597#19",
+"entry": 597,
+"text": "",
+"x": 396,
+"y": 20,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108e90"
+]
+},
+{
+"id": "597#20",
+"entry": 597,
+"text": "",
+"x": 0,
+"y": 30,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108f18",
+"0x108fc0"
+]
+},
+{
+"id": "597#21",
+"entry": 597,
+"text": "",
+"x": 62,
+"y": 30,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108f60"
+]
+},
+{
+"id": "597#22",
+"entry": 597,
+"text": "",
+"x": 124,
+"y": 30,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108f68"
+]
+},
+{
+"id": "597#23",
+"entry": 597,
+"text": "",
+"x": 186,
+"y": 30,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108f90"
+]
+},
+{
+"id": "597#24",
+"entry": 597,
+"text": "",
+"x": 248,
+"y": 30,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108fb8"
+]
+},
+{
+"id": "597#25",
+"entry": 597,
+"text": "GLEIN-NEIDR",
+"x": 310,
+"y": 30,
+"width": 62,
+"height": 10,
+"rect": [
+"0x108d98",
+"0x108e00"
+]
+},
+{
+"id": "597#26",
+"entry": 597,
+"text": "",
+"x": 372,
+"y": 30,
+"width": 61,
+"height": 10,
+"rect": [
+"0x108eb8"
+]
+},
+{
+"id": "597#27",
+"entry": 597,
+"text": "",
+"x": 433,
+"y": 30,
+"width": 60,
+"height": 10,
+"rect": [
+"0x108e80"
+]
+},
+{
+"id": "597#28",
+"entry": 597,
+"text": "",
+"x": 0,
+"y": 40,
+"width": 60,
+"height": 10,
+"rect": [
+"0x108fb0"
+]
+},
+{
+"id": "597#29",
+"entry": 597,
+"text": "",
+"x": 60,
+"y": 40,
+"width": 59,
+"height": 10,
+"rect": [
+"0x108d70"
+]
+},
+{
+"id": "597#30",
+"entry": 597,
+"text": "",
+"x": 119,
+"y": 40,
+"width": 56,
+"height": 10,
+"rect": [
+"0x108d78"
+]
+},
+{
+"id": "597#31",
+"entry": 597,
+"text": "",
+"x": 458,
+"y": 20,
+"width": 52,
+"height": 10,
+"rect": [
+"0x108d30"
+]
+},
+{
+"id": "597#32",
+"entry": 597,
+"text": "",
+"x": 175,
+"y": 40,
+"width": 52,
+"height": 10,
+"rect": [
+"0x108d88"
+]
+},
+{
+"id": "597#33",
+"entry": 597,
+"text": "",
+"x": 227,
+"y": 40,
+"width": 50,
+"height": 10,
+"rect": [
+"0x108f48",
+"0x108fc8"
+]
+},
+{
+"id": "597#34",
+"entry": 597,
+"text": "",
+"x": 277,
+"y": 40,
+"width": 49,
+"height": 10,
+"rect": [
+"0x108d38"
+]
+},
+{
+"id": "597#35",
+"entry": 597,
+"text": "",
+"x": 326,
+"y": 40,
+"width": 49,
+"height": 10,
+"rect": [
+"0x108d90"
+]
+},
+{
+"id": "597#36",
+"entry": 597,
+"text": "",
+"x": 375,
+"y": 40,
+"width": 49,
+"height": 10,
+"rect": [
+"0x108de8"
+]
+},
+{
+"id": "597#37",
+"entry": 597,
+"text": "",
+"x": 424,
+"y": 40,
+"width": 48,
+"height": 10,
+"rect": [
+"0x108ce8"
+]
+},
+{
+"id": "597#38",
+"entry": 597,
+"text": "",
+"x": 0,
+"y": 50,
+"width": 48,
+"height": 10,
+"rect": [
+"0x108d48"
+]
+},
+{
+"id": "597#39",
+"entry": 597,
+"text": "",
+"x": 48,
+"y": 50,
+"width": 48,
+"height": 10,
+"rect": [
+"0x108db0"
+]
+},
+{
+"id": "597#40",
+"entry": 597,
+"text": "",
+"x": 96,
+"y": 50,
+"width": 48,
+"height": 10,
+"rect": [
+"0x108ee0"
+]
+},
+{
+"id": "597#41",
+"entry": 597,
+"text": "",
+"x": 144,
+"y": 50,
+"width": 47,
+"height": 10,
+"rect": [
+"0x108d20"
+]
+},
+{
+"id": "597#42",
+"entry": 597,
+"text": "",
+"x": 191,
+"y": 50,
+"width": 47,
+"height": 10,
+"rect": [
+"0x108da8"
+]
+},
+{
+"id": "597#43",
+"entry": 597,
+"text": "",
+"x": 238,
+"y": 50,
+"width": 47,
+"height": 10,
+"rect": [
+"0x108dd0",
+"0x108e50"
+]
+},
+{
+"id": "597#44",
+"entry": 597,
+"text": "",
+"x": 285,
+"y": 50,
+"width": 47,
+"height": 10,
+"rect": [
+"0x108ee8"
+]
+},
+{
+"id": "597#45",
+"entry": 597,
+"text": "",
+"x": 332,
+"y": 50,
+"width": 47,
+"height": 10,
+"rect": [
+"0x108ef0"
+]
+},
+{
+"id": "597#46",
+"entry": 597,
+"text": "",
+"x": 379,
+"y": 50,
+"width": 46,
+"height": 10,
+"rect": [
+"0x108d08"
+]
+},
+{
+"id": "597#47",
+"entry": 597,
+"text": "",
+"x": 425,
+"y": 50,
+"width": 46,
+"height": 10,
+"rect": [
+"0x108e38"
+]
+},
+{
+"id": "597#48",
+"entry": 597,
+"text": "",
+"x": 0,
+"y": 60,
+"width": 45,
+"height": 10,
+"rect": [
+"0x108d00"
+]
+},
+{
+"id": "597#49",
+"entry": 597,
+"text": "",
+"x": 45,
+"y": 60,
+"width": 45,
+"height": 10,
+"rect": [
+"0x108e28"
+]
+},
+{
+"id": "597#50",
+"entry": 597,
+"text": "",
+"x": 90,
+"y": 60,
+"width": 45,
+"height": 10,
+"rect": [
+"0x108e98"
+]
+},
+{
+"id": "597#51",
+"entry": 597,
+"text": "",
+"x": 135,
+"y": 60,
+"width": 45,
+"height": 10,
+"rect": [
+"0x108f20"
+]
+},
+{
+"id": "597#52",
+"entry": 597,
+"text": "",
+"x": 180,
+"y": 60,
+"width": 44,
+"height": 10,
+"rect": [
+"0x108df0"
+]
+},
+{
+"id": "597#53",
+"entry": 597,
+"text": "Miu Kujo",
+"x": 224,
+"y": 60,
+"width": 43,
+"height": 10,
+"rect": [
+"0x108e78",
+"0x108fa0"
+]
+},
+{
+"id": "597#54",
+"entry": 597,
+"text": "",
+"x": 267,
+"y": 60,
+"width": 42,
+"height": 10,
+"rect": [
+"0x108f28"
+]
+},
+{
+"id": "597#55",
+"entry": 597,
+"text": "",
+"x": 472,
+"y": 40,
+"width": 40,
+"height": 10,
+"rect": [
+"0x108cf8"
+]
+},
+{
+"id": "597#56",
+"entry": 597,
+"text": "",
+"x": 471,
+"y": 50,
+"width": 40,
+"height": 10,
+"rect": [
+"0x108d18"
+]
+},
+{
+"id": "597#57",
+"entry": 597,
+"text": "",
+"x": 309,
+"y": 60,
+"width": 40,
+"height": 10,
+"rect": [
+"0x108da0",
+"0x108e48"
+]
+},
+{
+"id": "597#58",
+"entry": 597,
+"text": "",
+"x": 349,
+"y": 60,
+"width": 40,
+"height": 10,
+"rect": [
+"0x108e20"
+]
+},
+{
+"id": "597#59",
+"entry": 597,
+"text": "",
+"x": 389,
+"y": 60,
+"width": 40,
+"height": 10,
+"rect": [
+"0x108ec0"
+]
+},
+{
+"id": "597#60",
+"entry": 597,
+"text": "",
+"x": 429,
+"y": 60,
+"width": 38,
+"height": 10,
+"rect": [
+"0x108cf0"
+]
+},
+{
+"id": "597#61",
+"entry": 597,
+"text": "",
+"x": 467,
+"y": 60,
+"width": 38,
+"height": 10,
+"rect": [
+"0x108e18"
+]
+},
+{
+"id": "597#62",
+"entry": 597,
+"text": "",
+"x": 0,
+"y": 70,
+"width": 38,
+"height": 10,
+"rect": [
+"0x108e40"
+]
+},
+{
+"id": "597#63",
+"entry": 597,
+"text": "",
+"x": 38,
+"y": 70,
+"width": 37,
+"height": 10,
+"rect": [
+"0x108df8"
+]
+},
+{
+"id": "597#64",
+"entry": 597,
+"text": "",
+"x": 75,
+"y": 70,
+"width": 37,
+"height": 10,
+"rect": [
+"0x108e10"
+]
+},
+{
+"id": "597#65",
+"entry": 597,
+"text": "",
+"x": 112,
+"y": 70,
+"width": 37,
+"height": 10,
+"rect": [
+"0x108f70"
+]
+},
+{
+"id": "597#66",
+"entry": 597,
+"text": "",
+"x": 149,
+"y": 70,
+"width": 36,
+"height": 10,
+"rect": [
+"0x108d68"
+]
+},
+{
+"id": "597#67",
+"entry": 597,
+"text": "",
+"x": 185,
+"y": 70,
+"width": 35,
+"height": 10,
+"rect": [
+"0x108d40"
+]
+},
+{
+"id": "597#68",
+"entry": 597,
+"text": "ARMAS",
+"x": 220,
+"y": 70,
+"width": 33,
+"height": 10,
+"rect": [
+"0x108d50",
+"0x108d58",
+"0x108d60"
+]
+},
+{
+"id": "597#69",
+"entry": 597,
+"text": "JINRAI",
+"x": 253,
+"y": 70,
+"width": 32,
+"height": 10,
+"rect": [
+"0x108dd8",
+"0x108e58",
+"0x108f50",
+"0x108fd0"
+]
+},
+{
+"id": "597#70",
+"entry": 597,
+"text": "",
+"x": 285,
+"y": 70,
+"width": 29,
+"height": 10,
+"rect": [
+"0x108d28"
+]
+},
+{
+"id": "597#71",
+"entry": 597,
+"text": "",
+"x": 314,
+"y": 70,
+"width": 29,
+"height": 10,
+"rect": [
+"0x108d80"
+]
+},
+{
+"id": "597#72",
+"entry": 597,
+"text": "",
+"x": 343,
+"y": 70,
+"width": 28,
+"height": 10,
+"rect": [
+"0x108dc8"
+]
+},
+{
+"id": "597#73",
+"entry": 597,
+"text": "",
+"x": 371,
+"y": 70,
+"width": 28,
+"height": 10,
+"rect": [
+"0x108f40"
+]
+},
+{
+"id": "597#74",
+"entry": 597,
+"text": "",
+"x": 485,
+"y": 0,
+"width": 26,
+"height": 10,
+"rect": [
+"0x108e08"
+]
+},
+{
+"id": "597#75",
+"entry": 597,
+"text": "",
+"x": 399,
+"y": 70,
+"width": 25,
+"height": 10,
+"rect": [
+"0x108d10"
+]
+},
+{
+"id": "597#76",
+"entry": 597,
+"text": "",
+"x": 424,
+"y": 70,
+"width": 25,
+"height": 10,
+"rect": [
+"0x108de0"
+]
+},
+{
+"id": "208#0",
+"entry": 208,
+"text": "The Way You Die Decides How You Live",
+"x": 0,
+"y": 64,
+"width": 305,
+"height": 29,
+"rect": [
+"0x10071c"
+]
+},
+{
+"id": "208#1",
+"entry": 208,
+"text": "Those Who Protect, Those Protected",
+"x": 0,
+"y": 93,
+"width": 284,
+"height": 29,
+"rect": [
+"0x1006d4"
+]
+},
+{
+"id": "208#2",
+"entry": 208,
+"text": "From the South Seas with Love",
+"x": 0,
+"y": 122,
+"width": 239,
+"height": 29,
+"rect": [
+"0x1006dc"
+]
+},
+{
+"id": "208#3",
+"entry": 208,
+"text": "Final Episode: Flowers of Steel",
+"x": 239,
+"y": 122,
+"width": 238,
+"height": 29,
+"rect": [
+"0x100724"
+]
+},
+{
+"id": "208#4",
+"entry": 208,
+"text": "A Wonderful Miscalculation",
+"x": 284,
+"y": 93,
+"width": 215,
+"height": 29,
+"rect": [
+"0x1006c4"
+]
+},
+{
+"id": "208#5",
+"entry": 208,
+"text": "Beyond the Wailing of Oni",
+"x": 305,
+"y": 64,
+"width": 200,
+"height": 29,
+"rect": [
+"0x100714"
+]
+},
+{
+"id": "208#6",
+"entry": 208,
+"text": "The God That Man Made",
+"x": 0,
+"y": 151,
+"width": 191,
+"height": 29,
+"rect": [
+"0x1006bc"
+]
+},
+{
+"id": "208#7",
+"entry": 208,
+"text": "Their Own Holy Nights",
+"x": 191,
+"y": 151,
+"width": 175,
+"height": 29,
+"rect": [
+"0x1006cc"
+]
+},
+{
+"id": "208#8",
+"entry": 208,
+"text": "Signpost to Tomorrow",
+"x": 0,
+"y": 180,
+"width": 174,
+"height": 29,
+"rect": [
+"0x100674"
+]
+},
+{
+"id": "208#9",
+"entry": 208,
+"text": "Memories from Space",
+"x": 174,
+"y": 180,
+"width": 172,
+"height": 29,
+"rect": [
+"0x1006fc"
+]
+},
+{
+"id": "208#10",
+"entry": 208,
+"text": "Red Eyes, Blue Moon",
+"x": 346,
+"y": 180,
+"width": 164,
+"height": 29,
+"rect": [
+"0x10070c"
+]
+},
+{
+"id": "208#11",
+"entry": 208,
+"text": "The Price of Justice",
+"x": 0,
+"y": 209,
+"width": 158,
+"height": 29,
+"rect": [
+"0x10066c"
+]
+},
+{
+"id": "208#12",
+"entry": 208,
+"text": "The Man of Destiny",
+"x": 158,
+"y": 209,
+"width": 153,
+"height": 29,
+"rect": [
+"0x100694"
+]
+},
+{
+"id": "208#13",
+"entry": 208,
+"text": "The Black Executor",
+"x": 311,
+"y": 209,
+"width": 152,
+"height": 29,
+"rect": [
+"0x1006b4"
+]
+},
+{
+"id": "208#14",
+"entry": 208,
+"text": "Bonds Being Spun",
+"x": 366,
+"y": 151,
+"width": 142,
+"height": 29,
+"rect": [
+"0x1006e4"
+]
+},
+{
+"id": "208#15",
+"entry": 208,
+"text": "World Domination",
+"x": 0,
+"y": 238,
+"width": 140,
+"height": 29,
+"rect": [
+"0x10067c"
+]
+},
+{
+"id": "208#16",
+"entry": 208,
+"text": "Undying Feelings",
+"x": 140,
+"y": 238,
+"width": 134,
+"height": 29,
+"rect": [
+"0x1006f4"
+]
+},
+{
+"id": "208#17",
+"entry": 208,
+"text": "Signs of Change",
+"x": 274,
+"y": 238,
+"width": 129,
+"height": 29,
+"rect": [
+"0x1006ec"
+]
+},
+{
+"id": "208#18",
+"entry": 208,
+"text": "Black Chamber",
+"x": 0,
+"y": 267,
+"width": 119,
+"height": 29,
+"rect": [
+"0x100684"
+]
+},
+{
+"id": "208#19",
+"entry": 208,
+"text": "Memento Mori",
+"x": 119,
+"y": 267,
+"width": 115,
+"height": 29,
+"rect": [
+"0x100704"
+]
+},
+{
+"id": "208#20",
+"entry": 208,
+"text": "SUPERNOVA",
+"x": 403,
+"y": 238,
+"width": 102,
+"height": 29,
+"rect": [
+"0x1006a4"
+]
+},
+{
+"id": "208#21",
+"entry": 208,
+"text": "OVERDRIVE",
+"x": 234,
+"y": 267,
+"width": 94,
+"height": 29,
+"rect": [
+"0x10069c"
+]
+},
+{
+"id": "208#22",
+"entry": 208,
+"text": "Oni at Play",
+"x": 328,
+"y": 267,
+"width": 88,
+"height": 29,
+"rect": [
+"0x10068c"
+]
+},
+{
+"id": "208#23",
+"entry": 208,
+"text": "UNKNOWN",
+"x": 416,
+"y": 267,
+"width": 86,
+"height": 29,
+"rect": [
+"0x1006ac"
+]
+},
+{
+"id": "208#24",
+"entry": 208,
+"text": "Funds",
+"x": 0,
+"y": 40,
+"width": 27,
+"height": 10,
+"rect": [
+"0x10072c"
+]
+},
+{
+"id": "208#25",
+"entry": 208,
+"text": "SP",
+"x": 27,
+"y": 40,
+"width": 12,
+"height": 10,
+"rect": [
+"0x100734"
+]
+},
+{
+"id": "270#0",
+"entry": 270,
+"text": "Kouichi Hayase",
+"x": 48,
+"y": 272,
+"width": 99,
+"height": 19,
+"rect": []
+},
+{
+"id": "270#1",
+"entry": 270,
+"text": "Linebarrel",
+"x": 48,
+"y": 291,
+"width": 66,
+"height": 19,
+"rect": []
+},
+{
+"id": "271#0",
+"entry": 271,
+"text": "Reiji Moritsugu",
+"x": 48,
+"y": 272,
+"width": 98,
+"height": 19,
+"rect": []
+},
+{
+"id": "271#1",
+"entry": 271,
+"text": "Vardant",
+"x": 48,
+"y": 291,
+"width": 52,
+"height": 19,
+"rect": []
+},
+{
+"id": "272#0",
+"entry": 272,
+"text": "Satoru Yamashita",
+"x": 48,
+"y": 272,
+"width": 114,
+"height": 19,
+"rect": []
+},
+{
+"id": "272#1",
+"entry": 272,
+"text": "Hind-Kind",
+"x": 48,
+"y": 291,
+"width": 65,
+"height": 19,
+"rect": []
+},
+{
+"id": "273#0",
+"entry": 273,
+"text": "Miu Kujo",
+"x": 48,
+"y": 272,
+"width": 57,
+"height": 19,
+"rect": []
+},
+{
+"id": "273#1",
+"entry": 273,
+"text": "Painkiller",
+"x": 48,
+"y": 291,
+"width": 62,
+"height": 19,
+"rect": []
+},
+{
+"id": "274#0",
+"entry": 274,
+"text": "Hideaki Yajima",
+"x": 48,
+"y": 272,
+"width": 97,
+"height": 19,
+"rect": []
+},
+{
+"id": "274#1",
+"entry": 274,
+"text": "Apparition",
+"x": 48,
+"y": 291,
+"width": 68,
+"height": 19,
+"rect": []
+},
+{
+"id": "275#0",
+"entry": 275,
+"text": "Makoto Domyouji",
+"x": 48,
+"y": 272,
+"width": 112,
+"height": 19,
+"rect": []
+},
+{
+"id": "275#1",
+"entry": 275,
+"text": "HFX-19 Jinrai",
+"x": 48,
+"y": 291,
+"width": 89,
+"height": 19,
+"rect": []
+},
+{
+"id": "276#0",
+"entry": 276,
+"text": "Soubi Nakajima",
+"x": 48,
+"y": 272,
+"width": 101,
+"height": 19,
+"rect": []
+},
+{
+"id": "276#1",
+"entry": 276,
+"text": "Talisman",
+"x": 48,
+"y": 291,
+"width": 60,
+"height": 19,
+"rect": []
+},
+{
+"id": "277#0",
+"entry": 277,
+"text": "Jack Smith",
+"x": 48,
+"y": 272,
+"width": 72,
+"height": 19,
+"rect": []
+},
+{
+"id": "277#1",
+"entry": 277,
+"text": "Takeminakata",
+"x": 48,
+"y": 291,
+"width": 92,
+"height": 19,
+"rect": []
+},
+{
+"id": "278#0",
+"entry": 278,
+"text": "Takurou Sawatari",
+"x": 48,
+"y": 272,
+"width": 113,
+"height": 19,
+"rect": []
+},
+{
+"id": "278#1",
+"entry": 278,
+"text": "Idaten",
+"x": 48,
+"y": 291,
+"width": 41,
+"height": 19,
+"rect": []
+},
+{
+"id": "279#0",
+"entry": 279,
+"text": "Yurianne Faithful",
+"x": 48,
+"y": 272,
+"width": 111,
+"height": 19,
+"rect": []
+},
+{
+"id": "279#1",
+"entry": 279,
+"text": "Tsubaki-hime",
+"x": 48,
+"y": 291,
+"width": 90,
+"height": 19,
+"rect": []
+},
+{
+"id": "280#0",
+"entry": 280,
+"text": "Demitry Magarov",
+"x": 48,
+"y": 272,
+"width": 110,
+"height": 19,
+"rect": []
+},
+{
+"id": "280#1",
+"entry": 280,
+"text": "Kagutsuchi",
+"x": 48,
+"y": 291,
+"width": 72,
+"height": 19,
+"rect": []
+},
+{
+"id": "281#0",
+"entry": 281,
+"text": "Shizuna & Izuna Endo",
+"x": 48,
+"y": 272,
+"width": 139,
+"height": 19,
+"rect": []
+},
+{
+"id": "281#1",
+"entry": 281,
+"text": "Deceive",
+"x": 48,
+"y": 291,
+"width": 52,
+"height": 19,
+"rect": []
+},
+{
+"id": "282#0",
+"entry": 282,
+"text": "Emi Kizaki",
+"x": 48,
+"y": 272,
+"width": 67,
+"height": 19,
+"rect": []
+},
+{
+"id": "282#1",
+"entry": 282,
+"text": "Linebarrel",
+"x": 48,
+"y": 291,
+"width": 66,
+"height": 19,
+"rect": []
+},
+{
+"id": "283#0",
+"entry": 283,
+"text": "Katou Organization Soldier",
+"x": 48,
+"y": 272,
+"width": 174,
+"height": 19,
+"rect": []
+},
+{
+"id": "283#1",
+"entry": 283,
+"text": "Armas",
+"x": 48,
+"y": 291,
+"width": 43,
+"height": 19,
+"rect": []
+},
+{
+"id": "284#0",
+"entry": 284,
+"text": "Katou Organization Soldier",
+"x": 48,
+"y": 272,
+"width": 174,
+"height": 19,
+"rect": []
+},
+{
+"id": "284#1",
+"entry": 284,
+"text": "Armas",
+"x": 48,
+"y": 291,
+"width": 43,
+"height": 19,
+"rect": []
+},
+{
+"id": "285#0",
+"entry": 285,
+"text": "Katou Organization Soldier",
+"x": 48,
+"y": 272,
+"width": 174,
+"height": 19,
+"rect": []
+},
+{
+"id": "285#1",
+"entry": 285,
+"text": "Armas",
+"x": 48,
+"y": 291,
+"width": 43,
+"height": 19,
+"rect": []
+},
+{
+"id": "286#0",
+"entry": 286,
+"text": "Katou Organization Soldier",
+"x": 48,
+"y": 272,
+"width": 174,
+"height": 19,
+"rect": []
+},
+{
+"id": "286#1",
+"entry": 286,
+"text": "Idaten",
+"x": 48,
+"y": 291,
+"width": 41,
+"height": 19,
+"rect": []
+},
+{
+"id": "287#0",
+"entry": 287,
+"text": "Katou Organization Soldier",
+"x": 48,
+"y": 272,
+"width": 174,
+"height": 19,
+"rect": []
+},
+{
+"id": "287#1",
+"entry": 287,
+"text": "Tsubaki-hime",
+"x": 48,
+"y": 291,
+"width": 90,
+"height": 19,
+"rect": []
+},
+{
+"id": "288#0",
+"entry": 288,
+"text": "Katou Organization Soldier",
+"x": 48,
+"y": 272,
+"width": 174,
+"height": 19,
+"rect": []
+},
+{
+"id": "288#1",
+"entry": 288,
+"text": "Kagutsuchi",
+"x": 48,
+"y": 291,
+"width": 72,
+"height": 19,
+"rect": []
+},
+{
+"id": "289#0",
+"entry": 289,
+"text": "Takurou Sawatari",
+"x": 48,
+"y": 272,
+"width": 113,
+"height": 19,
+"rect": []
+},
+{
+"id": "289#1",
+"entry": 289,
+"text": "Idaten",
+"x": 48,
+"y": 291,
+"width": 41,
+"height": 19,
+"rect": []
+},
+{
+"id": "290#0",
+"entry": 290,
+"text": "Yurianne Faithful",
+"x": 48,
+"y": 272,
+"width": 111,
+"height": 19,
+"rect": []
+},
+{
+"id": "290#1",
+"entry": 290,
+"text": "Tsubaki-hime",
+"x": 48,
+"y": 291,
+"width": 90,
+"height": 19,
+"rect": []
+},
+{
+"id": "291#0",
+"entry": 291,
+"text": "Demitry Magarov",
+"x": 48,
+"y": 272,
+"width": 110,
+"height": 19,
+"rect": []
+},
+{
+"id": "291#1",
+"entry": 291,
+"text": "Kagutsuchi",
+"x": 48,
+"y": 291,
+"width": 72,
+"height": 19,
+"rect": []
+},
+{
+"id": "292#0",
+"entry": 292,
+"text": "Masaki Sugawara",
+"x": 48,
+"y": 272,
+"width": 114,
+"height": 19,
+"rect": []
+},
+{
+"id": "292#1",
+"entry": 292,
+"text": "Glein-Neidr",
+"x": 48,
+"y": 291,
+"width": 74,
+"height": 19,
+"rect": []
+},
+{
+"id": "293#0",
+"entry": 293,
+"text": "Soubi Nakajima",
+"x": 48,
+"y": 272,
+"width": 101,
+"height": 19,
+"rect": []
+},
+{
+"id": "293#1",
+"entry": 293,
+"text": "Talisman",
+"x": 48,
+"y": 291,
+"width": 60,
+"height": 19,
+"rect": []
+},
+{
+"id": "294#0",
+"entry": 294,
+"text": "Jack Smith",
+"x": 48,
+"y": 272,
+"width": 72,
+"height": 19,
+"rect": []
+},
+{
+"id": "294#1",
+"entry": 294,
+"text": "Takeminakata",
+"x": 48,
+"y": 291,
+"width": 92,
+"height": 19,
+"rect": []
+},
+{
+"id": "295#0",
+"entry": 295,
+"text": "Riku Ousei",
+"x": 48,
+"y": 272,
+"width": 69,
+"height": 19,
+"rect": []
+},
+{
+"id": "295#1",
+"entry": 295,
+"text": "Yaoyorozu",
+"x": 48,
+"y": 291,
+"width": 69,
+"height": 19,
+"rect": []
+},
+{
+"id": "296#0",
+"entry": 296,
+"text": "---",
+"x": 48,
+"y": 272,
+"width": 18,
+"height": 19,
+"rect": []
+},
+{
+"id": "296#1",
+"entry": 296,
+"text": "Mirror Satellite",
+"x": 48,
+"y": 291,
+"width": 98,
+"height": 19,
+"rect": []
+},
+{
+"id": "297#0",
+"entry": 297,
+"text": "---",
+"x": 48,
+"y": 272,
+"width": 18,
+"height": 19,
+"rect": []
+},
+{
+"id": "297#1",
+"entry": 297,
+"text": "Satellite Weapon",
+"x": 48,
+"y": 291,
+"width": 110,
+"height": 19,
+"rect": []
+},
+{
+"id": "298#0",
+"entry": 298,
+"text": "---",
+"x": 48,
+"y": 272,
+"width": 18,
+"height": 19,
+"rect": []
+},
+{
+"id": "298#1",
+"entry": 298,
+"text": "Helios",
+"x": 48,
+"y": 291,
+"width": 42,
+"height": 19,
+"rect": []
+},
+{
+"id": "299#0",
+"entry": 299,
+"text": "Eiji Kiriyama",
+"x": 48,
+"y": 272,
+"width": 80,
+"height": 19,
+"rect": []
+},
+{
+"id": "299#1",
+"entry": 299,
+"text": "Pretender",
+"x": 48,
+"y": 291,
+"width": 65,
+"height": 19,
+"rect": []
+},
+{
+"id": "300#0",
+"entry": 300,
+"text": "Kiriyama Heavy Industries Soldier",
+"x": 48,
+"y": 272,
+"width": 218,
+"height": 19,
+"rect": []
+},
+{
+"id": "300#1",
+"entry": 300,
+"text": "Jinrai",
+"x": 48,
+"y": 291,
+"width": 38,
+"height": 19,
+"rect": []
+},
+{
+"id": "301#0",
+"entry": 301,
+"text": "Makoto Domyouji",
+"x": 48,
+"y": 272,
+"width": 112,
+"height": 19,
+"rect": []
+},
+{
+"id": "301#1",
+"entry": 301,
+"text": "HFX-19 Jinrai",
+"x": 48,
+"y": 291,
+"width": 89,
+"height": 19,
+"rect": []
+},
+{
+"id": "302#0",
+"entry": 302,
+"text": "---",
+"x": 48,
+"y": 272,
+"width": 18,
+"height": 19,
+"rect": []
+},
+{
+"id": "302#1",
+"entry": 302,
+"text": "Mass-Produced Machina",
+"x": 48,
+"y": 291,
+"width": 160,
+"height": 19,
+"rect": []
+},
+{
+"id": "303#0",
+"entry": 303,
+"text": "---",
+"x": 48,
+"y": 272,
+"width": 18,
+"height": 19,
+"rect": []
+},
+{
+"id": "303#1",
+"entry": 303,
+"text": "Adamant",
+"x": 48,
+"y": 291,
+"width": 59,
+"height": 19,
+"rect": []
+},
+{
+"id": "304#0",
+"entry": 304,
+"text": "---",
+"x": 48,
+"y": 272,
+"width": 18,
+"height": 19,
+"rect": []
+},
+{
+"id": "304#1",
+"entry": 304,
+"text": "Central",
+"x": 48,
+"y": 291,
+"width": 47,
+"height": 19,
+"rect": []
+},
+{
+"id": "306#0",
+"entry": 306,
+"text": "Masaki Sugawara",
+"x": 48,
+"y": 272,
+"width": 114,
+"height": 19,
+"rect": []
+},
+{
+"id": "306#1",
+"entry": 306,
+"text": "Naked",
+"x": 48,
+"y": 291,
+"width": 41,
+"height": 19,
+"rect": []
+},
+{
+"id": "307#0",
+"entry": 307,
+"text": "Masaki Sugawara",
+"x": 48,
+"y": 272,
+"width": 114,
+"height": 19,
+"rect": []
+},
+{
+"id": "307#1",
+"entry": 307,
+"text": "Central",
+"x": 48,
+"y": 291,
+"width": 47,
+"height": 19,
+"rect": []
+},
+{
+"id": "308#0",
+"entry": 308,
+"text": "Reiji Moritsugu",
+"x": 48,
+"y": 272,
+"width": 98,
+"height": 19,
+"rect": []
+},
+{
+"id": "308#1",
+"entry": 308,
+"text": "Vardant",
+"x": 48,
+"y": 291,
+"width": 52,
+"height": 19,
+"rect": []
+},
+{
+"id": "309#0",
+"entry": 309,
+"text": "Satoru Yamashita",
+"x": 48,
+"y": 272,
+"width": 114,
+"height": 19,
+"rect": []
+},
+{
+"id": "309#1",
+"entry": 309,
+"text": "Hind-Kind",
+"x": 48,
+"y": 291,
+"width": 65,
+"height": 19,
+"rect": []
+},
+{
+"id": "310#0",
+"entry": 310,
+"text": "Miu Kujo",
+"x": 48,
+"y": 272,
+"width": 57,
+"height": 19,
+"rect": []
+},
+{
+"id": "310#1",
+"entry": 310,
+"text": "Painkiller",
+"x": 48,
+"y": 291,
+"width": 62,
+"height": 19,
+"rect": []
+},
+{
+"id": "311#0",
+"entry": 311,
+"text": "???",
+"x": 48,
+"y": 272,
+"width": 23,
+"height": 19,
+"rect": []
+},
+{
+"id": "311#1",
+"entry": 311,
+"text": "Stray Machina",
+"x": 48,
+"y": 291,
+"width": 93,
+"height": 19,
+"rect": []
+},
+{
+"id": "312#0",
+"entry": 312,
+"text": "Hideaki Yajima",
+"x": 48,
+"y": 272,
+"width": 97,
+"height": 19,
+"rect": []
+},
+{
+"id": "312#1",
+"entry": 312,
+"text": "Apparition",
+"x": 48,
+"y": 291,
+"width": 68,
+"height": 19,
+"rect": []
+},
+{
+"id": "313#0",
+"entry": 313,
+"text": "Reiji Moritsugu",
+"x": 48,
+"y": 272,
+"width": 98,
+"height": 19,
+"rect": []
+},
+{
+"id": "313#1",
+"entry": 313,
+"text": "Vardant",
+"x": 48,
+"y": 291,
+"width": 52,
+"height": 19,
+"rect": []
+},
+{
+"id": "314#0",
+"entry": 314,
+"text": "Soubi Nakajima",
+"x": 48,
+"y": 272,
+"width": 101,
+"height": 19,
+"rect": []
+},
+{
+"id": "314#1",
+"entry": 314,
+"text": "Talisman",
+"x": 48,
+"y": 291,
+"width": 60,
+"height": 19,
+"rect": []
+},
+{
+"id": "315#0",
+"entry": 315,
+"text": "Eiji Kiriyama",
+"x": 48,
+"y": 272,
+"width": 80,
+"height": 19,
+"rect": []
+},
+{
+"id": "315#1",
+"entry": 315,
+"text": "Pretender",
+"x": 48,
+"y": 291,
+"width": 65,
+"height": 19,
+"rect": []
+},
+{
+"id": "316#0",
+"entry": 316,
+"text": "---",
+"x": 48,
+"y": 272,
+"width": 18,
+"height": 19,
+"rect": []
+},
+{
+"id": "316#1",
+"entry": 316,
+"text": "Jinrai",
+"x": 48,
+"y": 291,
+"width": 38,
+"height": 19,
+"rect": []
+},
+{
+"id": "317#0",
+"entry": 317,
+"text": "Kouichi Hayase",
+"x": 48,
+"y": 272,
+"width": 99,
+"height": 19,
+"rect": []
+},
+{
+"id": "317#1",
+"entry": 317,
+"text": "Linebarrel",
+"x": 48,
+"y": 291,
+"width": 66,
+"height": 19,
+"rect": []
+},
+{
+"id": "210#0",
+"entry": 210,
+"text": "Status",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "210#1",
+"entry": 210,
+"text": "Talk",
+"x": 182,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "210#2",
+"entry": 210,
+"text": "Buy Items",
+"x": 4,
+"y": 212,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "210#3",
+"entry": 210,
+"text": "Sell Items",
+"x": 182,
+"y": 212,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "210#4",
+"entry": 210,
+"text": "Options",
+"x": 4,
+"y": 335,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "210#5",
+"entry": 210,
+"text": "Title Screen",
+"x": 182,
+"y": 335,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "210#6",
+"entry": 210,
+"text": "Save",
+"x": 4,
+"y": 458,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "210#7",
+"entry": 210,
+"text": "Next Stage",
+"x": 182,
+"y": 458,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "218#0",
+"entry": 218,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "219#0",
+"entry": 219,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "220#0",
+"entry": 220,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "221#0",
+"entry": 221,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "222#0",
+"entry": 222,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "223#0",
+"entry": 223,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "224#0",
+"entry": 224,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "225#0",
+"entry": 225,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "226#0",
+"entry": 226,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "227#0",
+"entry": 227,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "228#0",
+"entry": 228,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "229#0",
+"entry": 229,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "230#0",
+"entry": 230,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "231#0",
+"entry": 231,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "232#0",
+"entry": 232,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "233#0",
+"entry": 233,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "234#0",
+"entry": 234,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "235#0",
+"entry": 235,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "236#0",
+"entry": 236,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "237#0",
+"entry": 237,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "238#0",
+"entry": 238,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "239#0",
+"entry": 239,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "240#0",
+"entry": 240,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "241#0",
+"entry": 241,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "242#0",
+"entry": 242,
+"text": "Next Stage",
+"x": 4,
+"y": 89,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "243#0",
+"entry": 243,
+"text": "Next Stage",
+"x": 0,
+"y": 76,
+"width": 170,
+"height": 20,
+"rect": []
+},
+{
+"id": "498#0",
+"entry": 498,
+"text": "Chubu-Nippon Broadcasting",
+"x": 151,
+"y": 0,
+"width": 179,
+"height": 19,
+"rect": []
+}
+]

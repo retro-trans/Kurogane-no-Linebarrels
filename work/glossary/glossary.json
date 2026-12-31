@@ -1,0 +1,188 @@
+{
+ "people": [
+  {
+   "jp": "早瀬 浩一",
+   "en": "Kouichi Hayase",
+   "gender": "M",
+   "voice": "14, hero. Before Linebarrel: timid; after: brash, cocky 'ally of justice', 'imagine!' (souzou shiro). ore."
+  },
+  {
+   "jp": "城崎 絵美",
+   "en": "Emi Kizaki",
+   "gender": "F",
+   "voice": "quiet amnesiac girl, polite, 'You are the worst' (saitei desu)"
+  },
+  {
+   "jp": "森次 玲二",
+   "en": "Reiji Moritsugu",
+   "gender": "M",
+   "voice": "chief of the Special Task Force; cold, terse, exact"
+  },
+  {
+   "jp": "山下 サトル",
+   "en": "Satoru Yamashita",
+   "gender": "M",
+   "voice": "young, '-ssu' speech: casual but deferential; admires Moritsugu"
+  },
+  {
+   "jp": "遠藤 シズナ",
+   "en": "Shizuna Endo",
+   "gender": "F",
+   "voice": "twin sister, Kansai dialect: breezy, folksy, contractions"
+  },
+  {
+   "jp": "遠藤 イズナ",
+   "en": "Izuna Endo",
+   "gender": "M",
+   "voice": "twin brother, polite and mild"
+  },
+  {
+   "jp": "九条 美海",
+   "en": "Miu Kujo",
+   "gender": "F",
+   "voice": "kind, gentle, polite; nickname Miu-Miu"
+  },
+  {
+   "jp": "矢島 英明",
+   "en": "Hideaki Yajima",
+   "gender": "M",
+   "voice": "Kouichi's childhood friend, upright, blunt"
+  },
+  {
+   "jp": "道明寺 誠",
+   "en": "Makoto Domyouji",
+   "gender": "M",
+   "voice": "classmate, playful, laid-back charisma"
+  },
+  {
+   "jp": "菅原 マサキ",
+   "en": "Masaki Sugawara",
+   "gender": "M",
+   "voice": "Katou 1st Division captain in this game; loyal, stiff"
+  },
+  {
+   "jp": "沢渡 拓郎",
+   "en": "Takurou Sawatari",
+   "gender": "M",
+   "voice": "Katou 4th Division captain; thuggish, calls Linebarrel 'Two-Horns' (nihonzuno)"
+  },
+  {
+   "jp": "デミトリー・マガロフ",
+   "en": "Demitry Magarov",
+   "gender": "M",
+   "voice": "Katou 3rd Division captain; 'the old man' (danna) to Sawatari"
+  },
+  {
+   "jp": "ジャック・スミス",
+   "en": "Jack Smith",
+   "gender": "M",
+   "voice": "Katou 6th Division captain; one-eyed samurai"
+  },
+  {
+   "jp": "ユリアンヌ・フェイスフル",
+   "en": "Yurianne Faithful",
+   "gender": "F",
+   "voice": "Katou 7th Division captain; seductive, 'boy' (boku)"
+  },
+  {
+   "jp": "王政 陸",
+   "en": "Riku Ousei",
+   "gender": "M",
+   "voice": "Katou 8th Division captain; childish, contemptuous"
+  },
+  {
+   "jp": "中島 宗美",
+   "en": "Soubi Nakajima",
+   "gender": "M",
+   "voice": "gentle villager; polite"
+  },
+  {
+   "jp": "桐山 英治",
+   "en": "Eiji Kiriyama",
+   "gender": "M",
+   "voice": "president of Kiriyama Heavy Industries"
+  },
+  {
+   "jp": "加藤 久嵩",
+   "en": "Hisataka Katou",
+   "gender": "M",
+   "voice": "commander of the Katou Organization; 'imagine' (souzou seyo)"
+  },
+  {
+   "jp": "石神 邦生",
+   "en": "Kunio Ishigami",
+   "gender": "M",
+   "voice": "JUDA president; urbane, teasing"
+  },
+  {
+   "jp": "緒川 結衣",
+   "en": "Yui Ogawa",
+   "gender": "F",
+   "voice": "secretary/operator; crisp reports"
+  },
+  {
+   "jp": "レイチェル・キャルヴィン",
+   "en": "Rachel Calvin",
+   "gender": "F",
+   "voice": "young genius engineer; energetic"
+  },
+  {
+   "jp": "新山 理沙子",
+   "en": "Risako Niiyama",
+   "gender": "F",
+   "voice": "childhood friend; caring"
+  },
+  {
+   "jp": "五十嵐 忍",
+   "en": "Shinobu Igarashi",
+   "gender": "-",
+   "voice": ""
+  }
+ ],
+ "mecha": {
+  "ラインバレル": "Linebarrel",
+  "ヴァーダント": "Vardant",
+  "ハインド・カインド": "Hind-Kind",
+  "ペインキラー": "Painkiller",
+  "アパレシオン": "Apparition",
+  "迅雷": "Jinrai",
+  "タリスマン": "Talisman",
+  "タケミナカタ": "Takeminakata",
+  "イダテン": "Idaten",
+  "ツバキヒメ": "Tsubaki-hime",
+  "カグツチ": "Kagutsuchi",
+  "ディスィーブ": "Deceive",
+  "グラン・ネイドル": "Glein-Neidr",
+  "ヤオヨロズ": "Yaoyorozu",
+  "プリテンダー": "Pretender",
+  "アダマント": "Adamant",
+  "ヘリオス": "Helios",
+  "セントラル": "Central",
+  "ネイキッド": "Naked"
+ },
+ "terms": {
+  "ＪＵＤＡ": "JUDA",
+  "特務室": "Special Task Force",
+  "加藤機関": "the Katou Organization",
+  "マキナ": "Machina (plural Machina)",
+  "アルマ": "Armas (plural Armas)",
+  "ファクター": "Factor",
+  "Ｄソイル": "D-SOIL",
+  "エグゼキューター": "Executor",
+  "オーバーライド": "Override",
+  "モードＢ": "Mode-B",
+  "モードＣ": "Mode-C",
+  "マキナ人間": "Human-Machina",
+  "アルマ人間": "Human-Armas",
+  "ハグレマキナ": "Stray Machina",
+  "キリヤマ重工": "Kiriyama Heavy Industries",
+  "特自": "the Special SDF",
+  "正義の味方": "ally of justice",
+  "早瀬軍団": "Hayase Corps",
+  "二本角": "Two-Horns",
+  "総司令": "Commander",
+  "一番隊隊長": "1st Division captain"
+ },
+ "source": "https://en.wikipedia.org/wiki/Linebarrels_of_Iron",
+ "policy": "No honorifics except where they carry the joke; family names as in the source; whole-game spelling Katou, Kouichi."
+}
