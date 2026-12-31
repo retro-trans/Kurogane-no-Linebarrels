@@ -1,4 +1,11 @@
 # Changelog
+## 0.8.0 (2026-12-31, first public release)
+- Same translation and program as test build 0.1.2, built from a clean copy of the disc: unused leftovers of earlier test builds are gone, and four tutorial pictures are redrawn with the final version of their script (a few pixels in the turn list).
+- The repository builds this image from a new clone.
+- Data Install files made with the Japanese version or with 0.1.0 keep the old text: delete `PSP/SAVEDATA/ULJM05495DAT` or install again.
+- Patch: `Kurogane-no-Linebarrels-English-v0.8.0.xdelta`, for the original Japanese image.
+  Source image SHA-1 `568509d35f2524ca5b41cbefe49ab9dd633e5bbc`, patched image SHA-1 `b31bcff1833915c604b2e088c64d976a5da91ba7`.
+
 ## 0.1.2 (2026-12-31, test build, not released)
 - Small lettering: button prompts, status page labels, "Not learned", weapon, item and ability names on status pages, shop headers, "Cost" and "Anim" are clean now. The game shrinks its normal letters to 0.8 or 0.7 for these and drops pixel rows and columns. They now use their own 11-pixel letters, shown without scaling (`tools/smalltext.py`).
 - Saves from 0.1.0 and 0.1.1 are not affected. Data Install files made with 0.1.1 can stay: only the program changed. Emulator states from older builds do not fit.

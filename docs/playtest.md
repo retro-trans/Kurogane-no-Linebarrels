@@ -30,3 +30,6 @@ Stages 1 to 3 were played in order from New Game with weakened enemies, with all
 
 ## Build 0.1.2
 Small lettering (B06) checked after a cold boot: pilot, machine, Train and Equip pages, shop, options, gallery, tutorial, timer, deployment, battle menu, weapon list, forecast and battle status page. Stage 2 was started, lost and continued. No HNM attack was learned yet, so names in that list were not seen. No real PSP was used.
+
+## Release 0.8.0
+Checked on the release image after a cold boot: all 25 stages opened through the stage shortcut, first line and battle map; the save after stage 3 (made with 0.1.0) loads; status pages; all five tutorial pages; the test map cleared up to the staff credits. The Data Install run of 0.1.0 was not repeated.

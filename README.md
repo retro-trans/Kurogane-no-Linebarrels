@@ -14,7 +14,7 @@ The parts that most need a reader or a player are listed under [Status](#status)
 
 ## Play it
 
-**No patch has been released yet.** The current version, 0.1.2, is a local test build. It covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Kurogane-no-Linebarrels/releases/tag/v0.8.0)**, the first public one. It covers:
 
 - The scripts of all 25 stages, the Talk scenes between stages, and the Linebarrel Theater skits.
 - Battle lines, menus, tutorial, weapons, items, abilities, gallery, glossary, save messages and staff credits.
@@ -24,8 +24,34 @@ The parts that most need a reader or a player are listed under [Status](#status)
 Voices stay in Japanese. So do the title logo, the copyright line and a few shop signs in the backgrounds. The opening and ending songs have
 no subtitles.
 
-Download and install steps will be added here with the first release. Until then you can build it from your own disc, as described
-[below](#translate-it).
+### Apply
+
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
+**Refresh catalog**, select your Japanese `.iso`, choose **Latest** and click **Patch**. Or patch it yourself:
+
+| Platform | Edition | Required input | Patch |
+| --- | --- | --- | --- |
+| PSP | Japanese, ULJM-05495, version 1.01 | plain `.iso` image (unpack a CSO first) | `Kurogane-no-Linebarrels-English-v0.8.0.xdelta` |
+
+Your image must match these values:
+
+| | |
+| --- | --- |
+| Size | 1,369,473,024 bytes |
+| SHA-1 | `568509d35f2524ca5b41cbefe49ab9dd633e5bbc` |
+| MD5 | `08291b425283323e6250dc7a0a062352` |
+| SHA-256 | `bb68a284da2f2af46d36cd27719cd7de720c33c230e33e5ce3b89dd42ff2db89` |
+
+Use Delta Patcher, or xdelta3 on the command line:
+
+    xdelta3 -d -s "Kurogane no Linebarrels (Japan).iso" Kurogane-no-Linebarrels-English-v0.8.0.xdelta "Kurogane no Linebarrels (English v0.8.0).iso"
+
+The result must have the SHA-1 `b31bcff1833915c604b2e088c64d976a5da91ba7`.
+
+- **Start the patched game from a cold boot.** Emulator save states keep the old program in memory.
+- **Old Data Install files keep the Japanese text.** Delete `PSP/SAVEDATA/ULJM05495DAT`, or install again. Your saves are in other folders.
+- Saves from the Japanese version have not been tested.
+- Tested in PPSSPP only. A real PSP needs custom firmware; see the [hardware notes](docs/hardware_notes.md).
 
 ## Check the translation
 
@@ -48,12 +74,7 @@ You need two files from your own copy of the game:
 2. The decrypted program file. PPSSPP writes it when `DumpDecryptedEboots = True` is set in `ppsspp.ini` and the game is started once:
    `PSP/SYSTEM/DUMP/ULJM05495_EBOOT.BIN` in its memory stick folder. Copy it to `work/source/eboot/EBOOT.dec.bin`.
 
-| Disc image | |
-| --- | --- |
-| Size | 1,369,473,024 bytes |
-| SHA-1 | `568509d35f2524ca5b41cbefe49ab9dd633e5bbc` |
-| MD5 | `08291b425283323e6250dc7a0a062352` |
-| SHA-256 | `bb68a284da2f2af46d36cd27719cd7de720c33c230e33e5ce3b89dd42ff2db89` |
+The disc image must match the checksums [above](#apply).
 
 Set up once:
 
@@ -75,11 +96,8 @@ python tools/build.py                  # build work/output/test.iso
 python tools/verify_iso.py             # read the image back and compare it
 ```
 
-Without edits, a first build in a new clone gives an image with the SHA-1 `b31bcff1833915c604b2e088c64d976a5da91ba7`. Other library versions
-may draw a few pixels differently, so trust `verify_iso.py`, which must report 0 problems. The checksum in the changelog belongs to our own
-test image: it has unused leftovers of earlier builds and tiny pixel differences in four tutorial pictures.
-
-Old Data Install files keep the old text. If you installed the game data before, delete `PSP/SAVEDATA/ULJM05495DAT` or install again.
+Without edits, a build of the tag `v0.8.0` gives the released image. Other library versions may draw a few pixels differently, so trust
+`verify_iso.py`, which must report 0 problems.
 
 ## What is here
 
@@ -146,7 +164,7 @@ Fonts: Roboto Condensed and Roboto SemiCondensed by The Roboto Project Authors (
 | Playtesting | partial, in PPSSPP only |
 
 **Played in English:** stages 1 to 3 in order, with every menu of the first three intermissions, the gallery and the tutorial. Enemies were
-weakened to save time, so nothing is known about the balance. The start of every other stage was opened through a debug shortcut.
+weakened to save time. Every other stage was opened through a debug shortcut and checked up to its battle map.
 
 **Not played yet:** stages 4 to 25 in normal play, the ending scenes, seven of the nine choice windows, 21 of the 26 Linebarrel Theater
 skits, most Talk scenes, and anything on a real PSP.
