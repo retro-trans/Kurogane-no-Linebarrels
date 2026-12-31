@@ -16,7 +16,6 @@ link to https://github.com/retro-trans/Kurogane-no-Linebarrels, name the license
 
 ## Not covered
 
-- **The game.** *Kurogane no Linebarrels*, its script, characters, music and artwork belong to their owners. That includes any game
-  artwork in `docs/social-preview.png`. These licenses cover only our own work and give no rights to the game.
+- **The game.** *Kurogane no Linebarrels*, its script, characters, music and artwork belong to their owners. These licenses cover only our own work and give no rights to the game.
 - **The fonts.** Roboto Condensed and Roboto SemiCondensed ([license](tools/fonts/OFL.txt)) and Fusion Pixel Font
   ([license](tools/fonts/fusion10/OFL.txt), and the licenses in `tools/fonts/fusion10/LICENSES/`) stay under their own terms.

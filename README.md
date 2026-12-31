@@ -1,7 +1,7 @@
 # Kurogane no Linebarrels — translation project
 
 An English translation of **Kurogane no Linebarrels** (鉄のラインバレル; PSP, Hudson, 2009), also known as *Linebarrels of Iron*, and the
-tools it is built with. It supports the Japanese disc **ULJM-05495, version 1.01**.
+tools it is built with. It supports the Japanese disc **ULJM-05495, version 1.01**. Other editions and versions have not been checked.
 
 ## Contribute
 
